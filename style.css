@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.app {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px; /* responsive width */
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+/* Input + Button container */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+/* Input */
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Button */
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #2196f3;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1976d2;
+}
+
+/* Weather Image */
+#weatherImg {
+    width: 80px;
+    max-width: 100%;
+    margin: 10px 0;
+}
+
+/* Temperature */
+#temp {
+    font-size: 32px;
+    margin: 5px;
+}
+
+/* Details */
+.details {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* 📱 Mobile Optimization */
+@media (max-width: 480px) {
+    .app {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    #temp {
+        font-size: 26px;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+.input-group title{
+    display:flex
+    
+}
